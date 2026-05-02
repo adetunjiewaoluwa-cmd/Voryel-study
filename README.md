@@ -41,4 +41,4 @@ await supabase.from("questions").insert([ { question, options, answer, subject, 
 
 ); }
 
-# Voryel-study
+# Voryel-study.
